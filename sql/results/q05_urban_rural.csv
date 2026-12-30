@@ -1,0 +1,3 @@
+urban_rural,hospitals,discharges,payment_per_discharge,charge_to_payment,avg_provider_markup
+Urban,2141,4552373.0,15484.0,6.2,6.65
+Rural,765,400108.0,11549.0,4.52,4.86

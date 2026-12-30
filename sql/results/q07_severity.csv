@@ -1,0 +1,5 @@
+severity,discharges,payment_per_discharge,charge_to_payment
+With MCC,2512614.0,16740.0,5.92
+Not classified,1324922.0,15586.0,6.18
+Without CC/MCC,149418.0,11164.0,6.9
+With CC,965527.0,11116.0,6.47
